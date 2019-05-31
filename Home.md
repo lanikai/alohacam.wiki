@@ -5,6 +5,7 @@ This wiki is open and editable for the Alohacam community. We hope this will be 
 Please feel free to register any Issues – whether they're bug reports, feature requests, or general comments. We would love to hear from you! 
 
 
-
-❤️
+<br>
+<br>
+❤️ <br>
 Lanikai Labs
