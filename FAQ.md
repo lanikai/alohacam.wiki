@@ -1,5 +1,5 @@
 # 🌈Alohacam Beta FAQs
-Alohacam Beta FAQs
+
 
 # What is Alohacam?
 Alohacam is a video streaming solution for embedded devices, powered by our WebRTC native library, AlohaRTC. 
