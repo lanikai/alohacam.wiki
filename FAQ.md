@@ -40,6 +40,9 @@ We're glad you like Alohacam! We're not planning a public release of our code ba
 # I have a feature request!
 Excellent – we can't wait to hear it! Send us a note at aloha@lanikailabs.com! 
 
+# I accidentally deleted my device and can't re-add it! 
+Whoops! No worries – just run `rm cert.pem` on your device to clear the original certificate. Now you should be able to re-add it! Reach out to us at aloha@lanikailabs.com if you're still having issues. 
+
 # Help! I can't get this to work!
 Shoot us an email at aloha@lanikailabs.com, and we'll help you out! 
 
